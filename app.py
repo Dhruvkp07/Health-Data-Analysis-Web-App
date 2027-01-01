@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import streamlit as st
 import pandas as pd
 import numpy as np
@@ -64,8 +66,8 @@ st.markdown("""
 # Load Data
 @st.cache_data
 def load_data():
-    df = pd.read_csv('synthetic_mental_health_dataset__1_.csv')
-    return df
+    dataset_path = Path(__file__).resolve().with_name('synthetic_mental_health_dataset__1_.csv')
+    return pd.read_csv(dataset_path)
 
 # Sidebar Navigation
 def sidebar_navigation():
