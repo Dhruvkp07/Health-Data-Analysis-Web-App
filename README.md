@@ -16,7 +16,7 @@ This dashboard provides comprehensive insights into how daily habits like sleep,
 ## 🛠️ Setup Instructions
 
 ### Step 1: Install Python
-Make sure you have Python 3.8 or higher installed on your system.
+Use Python 3.11 for this setup. The pinned dependencies were tested on Python 3.11.
 
 ### Step 2: Create Project Folder
 Create a new folder for your project and navigate to it:
@@ -117,7 +117,7 @@ This project demonstrates:
 
 If you encounter any issues:
 1. Check that all files are in the correct location
-2. Verify Python version (3.8+)
+2. Verify that your environment uses Python 3.11
 3. Ensure all dependencies are installed
 4. Check the terminal for error messages
 
